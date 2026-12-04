@@ -1670,19 +1670,19 @@
     ]
   },
   "packageFolders": {
-    "/Users/ivannunezfrayre/.nuget/packages/": {}
+    "C:\\Users\\Paco Arriaga\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/ivannunezfrayre/Desktop/Windows/D/Escritorio/CURSOS/LTI/Programación de Aplicativos Moviles/PROGRAMAS/PROG1/src/ProgramasFacpya.Api/ProgramasFacpya.Api.csproj",
+      "projectUniqueName": "C:\\Users\\Paco Arriaga\\Desktop\\BACK_PIA\\PROG1\\src\\ProgramasFacpya.Api\\ProgramasFacpya.Api.csproj",
       "projectName": "ProgramasFacpya.Api",
-      "projectPath": "/Users/ivannunezfrayre/Desktop/Windows/D/Escritorio/CURSOS/LTI/Programación de Aplicativos Moviles/PROGRAMAS/PROG1/src/ProgramasFacpya.Api/ProgramasFacpya.Api.csproj",
-      "packagesPath": "/Users/ivannunezfrayre/.nuget/packages/",
-      "outputPath": "/Users/ivannunezfrayre/Desktop/Windows/D/Escritorio/CURSOS/LTI/Programación de Aplicativos Moviles/PROGRAMAS/PROG1/src/ProgramasFacpya.Api/obj/",
+      "projectPath": "C:\\Users\\Paco Arriaga\\Desktop\\BACK_PIA\\PROG1\\src\\ProgramasFacpya.Api\\ProgramasFacpya.Api.csproj",
+      "packagesPath": "C:\\Users\\Paco Arriaga\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Paco Arriaga\\Desktop\\BACK_PIA\\PROG1\\src\\ProgramasFacpya.Api\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "/Users/ivannunezfrayre/.nuget/NuGet/NuGet.Config"
+        "C:\\Users\\Paco Arriaga\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net9.0"
@@ -1706,7 +1706,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.200"
+      "SdkAnalysisLevel": "9.0.300"
     },
     "frameworks": {
       "net9.0": {
@@ -1752,16 +1752,8 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.203/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.318/PortableRuntimeIdentifierGraph.json"
       }
     }
-  },
-  "logs": [
-    {
-      "code": "NU1900",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json."
-    }
-  ]
+  }
 }
